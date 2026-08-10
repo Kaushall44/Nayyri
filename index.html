@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nayyri — Luxury Indian Fashion</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span>N</span><span>A</span><span>Y</span><span>Y</span><span>R</span><span>I</span>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-left">
+      <a href="#collections">Collections</a>
+      <a href="#about">Our Story</a>
+    </div>
+    <div class="nav-logo">
+      <a href="#">NAYYRI</a>
+    </div>
+    <div class="nav-right">
+      <a href="#contact">Contact</a>
+      <a href="#" id="cart-icon"><i class="fa-solid fa-bag-shopping"></i> <span id="cart-count">0</span></a>
+    </div>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#collections" class="mob-link">Collections</a>
+    <a href="#about" class="mob-link">Our Story</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="hero-pattern"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-sub reveal">— Crafted with Grace —</p>
+      <h1 class="hero-title reveal">Wear the Art<br/><em>of India</em></h1>
+      <p class="hero-desc reveal">Premium hand-crafted kurtis &amp; traditional Indian wear,<br/>stitched for the woman who carries culture with elegance.</p>
+      <a href="#collections" class="btn-primary reveal">Explore Collection</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Premium Kurtis</span><span>✦</span>
+      <span>Hand Embroidered</span><span>✦</span>
+      <span>Custom Stitching</span><span>✦</span>
+      <span>Luxury Fabric</span><span>✦</span>
+      <span>Traditional Elegance</span><span>✦</span>
+      <span>Premium Kurtis</span><span>✦</span>
+      <span>Hand Embroidered</span><span>✦</span>
+      <span>Custom Stitching</span><span>✦</span>
+      <span>Luxury Fabric</span><span>✦</span>
+      <span>Traditional Elegance</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- COLLECTIONS -->
+  <section id="collections">
+    <div class="section-header reveal">
+      <p class="section-tag">Our Finest</p>
+      <h2>The Collection</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="kurti">Kurtis</button>
+      <button class="filter-btn" data-filter="stitched">Stitched Sets</button>
+      <button class="filter-btn" data-filter="festive">Festive</button>
+    </div>
+
+    <div class="products-grid">
+
+      <div class="product-card reveal" data-category="kurti">
+        <div class="product-img-wrap">
+          <div class="product-img" style="background: linear-gradient(135deg, #c9a96e 0%, #8b5e3c 100%);">
+            <div class="img-placeholder"><i class="fa-solid fa-vest"></i></div>
+          </div>
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Zari Bloom Kurti" data-price="2499">Add to Cart</button>
+            <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <span class="badge">New</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Kurti</p>
+          <h3>Zari Bloom Kurti</h3>
+          <p class="product-price">₹2,499</p>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="stitched">
+        <div class="product-img-wrap">
+          <div class="product-img" style="background: linear-gradient(135deg, #6b4c7a 0%, #3d2052 100%);">
+            <div class="img-placeholder"><i class="fa-solid fa-person-dress"></i></div>
+          </div>
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Royal Anarkali Set" data-price="4999">Add to Cart</button>
+            <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <span class="badge bestseller">Bestseller</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Stitched Set</p>
+          <h3>Royal Anarkali Set</h3>
+          <p class="product-price">₹4,999</p>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="festive">
+        <div class="product-img-wrap">
+          <div class="product-img" style="background: linear-gradient(135deg, #c0392b 0%, #7b1a1a 100%);">
+            <div class="img-placeholder"><i class="fa-solid fa-vest"></i></div>
+          </div>
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Festive Silk Kurti" data-price="3299">Add to Cart</button>
+            <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <span class="badge festive-badge">Festive</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Festive Wear</p>
+          <h3>Festive Silk Kurti</h3>
+          <p class="product-price">₹3,299</p>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="kurti">
+        <div class="product-img-wrap">
+          <div class="product-img" style="background: linear-gradient(135deg, #2e7d5e 0%, #1a4d3a 100%);">
+            <div class="img-placeholder"><i class="fa-solid fa-vest"></i></div>
+          </div>
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Mint Chikankari Kurti" data-price="1899">Add to Cart</button>
+            <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Kurti</p>
+          <h3>Mint Chikankari Kurti</h3>
+          <p class="product-price">₹1,899</p>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="stitched">
+        <div class="product-img-wrap">
+          <div class="product-img" style="background: linear-gradient(135deg, #b8860b 0%, #6b4c00 100%);">
+            <div class="img-placeholder"><i class="fa-solid fa-person-dress"></i></div>
+          </div>
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Golden Hour Palazzo Set" data-price="5499">Add to Cart</button>
+            <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <span class="badge bestseller">Bestseller</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Stitched Set</p>
+          <h3>Golden Hour Palazzo Set</h3>
+          <p class="product-price">₹5,499</p>
+        </div>
+      </div>
+
+      <div class="product-card reveal" data-category="festive">
+        <div class="product-img-wrap">
+          <div class="product-img" style="background: linear-gradient(135deg, #e91e8c 0%, #880e4f 100%);">
+            <div class="img-placeholder"><i class="fa-solid fa-vest"></i></div>
+          </div>
+          <div class="product-overlay">
+            <button class="btn-add-cart" data-name="Bridal Pink Sharara" data-price="6999">Add to Cart</button>
+            <button class="btn-wishlist"><i class="fa-regular fa-heart"></i></button>
+          </div>
+          <span class="badge">New</span>
+        </div>
+        <div class="product-info">
+          <p class="product-category">Festive Wear</p>
+          <h3>Bridal Pink Sharara</h3>
+          <p class="product-price">₹6,999</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURES STRIP -->
+  <section id="features">
+    <div class="features-grid">
+      <div class="feature-item reveal">
+        <i class="fa-solid fa-scissors"></i>
+        <h4>Custom Stitching</h4>
+        <p>Tailored to your exact measurements</p>
+      </div>
+      <div class="feature-item reveal">
+        <i class="fa-solid fa-gem"></i>
+        <h4>Premium Fabrics</h4>
+        <p>Silk, cotton &amp; handloom weaves</p>
+      </div>
+      <div class="feature-item reveal">
+        <i class="fa-solid fa-truck-fast"></i>
+        <h4>Pan India Delivery</h4>
+        <p>Fast &amp; secure shipping nationwide</p>
+      </div>
+      <div class="feature-item reveal">
+        <i class="fa-solid fa-star"></i>
+        <h4>Handcrafted</h4>
+        <p>Every piece made with artisan care</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-container">
+      <div class="about-visual reveal">
+        <div class="about-img-frame">
+          <div class="about-img-inner">
+            <i class="fa-solid fa-khanda"></i>
+          </div>
+        </div>
+        <div class="about-accent-box"></div>
+      </div>
+      <div class="about-text reveal">
+        <p class="section-tag">Our Story</p>
+        <h2>Born from a<br/><em>Love of Tradition</em></h2>
+        <div class="divider left"></div>
+        <p>Nayyri was born from a deep reverence for India's rich textile heritage. Every kurti, every stitched ensemble is a quiet celebration of the craftsmanship passed down through generations.</p>
+        <p>We work with skilled artisans to bring you pieces that are not just clothes — they are stories woven in thread, dyed in culture, and cut with precision.</p>
+        <a href="#collections" class="btn-secondary">View Our Work</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-header reveal">
+      <p class="section-tag">Kind Words</p>
+      <h2>What Our Customers Say</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="testimonials-track">
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The kurti I ordered was absolutely stunning. The fabric quality and stitching were flawless — exactly what I wanted for Eid."</p>
+        <div class="testi-author">— Sana M., Mumbai</div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Nayyri's anarkali set was the highlight of my sister's mehendi. Everyone kept asking where I got it from!"</p>
+        <div class="testi-author">— Priya R., Delhi</div>
+      </div>
+      <div class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Ordered a custom stitched palazzo set — perfect fit, gorgeous embroidery. Will definitely order again."</p>
+        <div class="testi-author">— Fatima K., Hyderabad</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM CTA -->
+  <section id="instagram-cta">
+    <div class="insta-inner reveal">
+      <i class="fa-brands fa-instagram"></i>
+      <h2>Follow Our Journey</h2>
+      <p>See our latest drops, behind-the-scenes &amp; styling inspiration</p>
+      <a href="https://www.instagram.com/nayyri_" target="_blank" class="btn-primary insta-btn">@nayyri_ on Instagram</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header reveal">
+      <p class="section-tag">Get in Touch</p>
+      <h2>Order &amp; Enquiries</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="contact-container">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>Message us to place your order</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-brands fa-instagram"></i>
+          <div>
+            <h4>Instagram</h4>
+            <p>@nayyri_</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <h4>Ships Across India</h4>
+            <p>Pan India delivery available</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <input type="text" placeholder="Your Name" required />
+        <input type="tel" placeholder="Phone / WhatsApp Number" required />
+        <select>
+          <option value="" disabled selected>What are you looking for?</option>
+          <option>Kurti</option>
+          <option>Stitched Set</option>
+          <option>Festive Wear</option>
+          <option>Custom Order</option>
+        </select>
+        <textarea placeholder="Tell us about your requirements..." rows="4"></textarea>
+        <button type="submit" class="btn-primary">Send Enquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-top">
+      <div class="footer-logo">NAYYRI</div>
+      <p class="footer-tagline">Luxury Indian Fashion — Crafted with Grace</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/nayyri_" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nayyri. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cart-sidebar">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Your bag is empty.</p>
+    </div>
+    <div class="cart-footer" id="cart-footer" style="display:none">
+      <div class="cart-total">Total: <strong id="cart-total">₹0</strong></div>
+      <a href="#contact" class="btn-primary" id="checkout-btn">Place Order via WhatsApp</a>
+    </div>
+  </div>
+  <div class="cart-backdrop" id="cart-backdrop"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
